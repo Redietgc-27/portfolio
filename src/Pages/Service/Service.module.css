@@ -1,0 +1,72 @@
+.servicessection {
+  padding: 60px 30px;
+}
+
+.container {
+  text-align: center;
+}
+
+.servicesgrid {
+  width: 90%;
+  display: grid;
+  margin: 2% auto;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  padding: 30px;
+}
+
+.servicecard {
+  background-color: transparent;
+  border-radius: 16px;
+  padding: 40px 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid var(--yellow-theme-main-color);
+}
+
+.servicecard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.iconcontainer {
+  margin-bottom: 20px;
+}
+
+.icon {
+  font-size: 4rem;
+}
+
+.color {
+  color: #e67e22;
+}
+
+.servicetitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.servicedescription {
+  font-size: 0.95rem;
+  color: #666;
+  line-height: 1.6;
+}
+.servicecard p {
+  color: var(--yellow-theme-sub-text-color);
+}
+
+@media only screen and (min-width: 721px) and (max-width: 980px) {
+  .servicesgrid {
+    grid-template-columns: repeat(2, 1fr);
+    width: 96%;
+  }
+}
+
+@media only screen and (max-width: 720px) {
+  .servicesgrid {
+    grid-template-columns: repeat(1, 1fr);
+    width: 96%;
+  }
+}

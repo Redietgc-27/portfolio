@@ -1,0 +1,13 @@
+.app {
+  height: 100%;
+  /* background-image: url(../src/assets/images/fili-santillan-1HCb2gPk3ik-unsplash.jpg); */
+  background-size: cover; /* Ensures the image covers the whole background */
+  background-position: center; /* Centers the image */
+  background-repeat: no-repeat; /* Prevents the image from repeating */
+  position: relative; /* 'inherit' can cause issues; 'relative' is usually safer */
+  width: 100%;
+  min-height: 100vh; /* Makes sure it fills at least the full viewport height */
+}
+.appmain {
+  height: calc(100% - 80px);
+}
